@@ -17,6 +17,7 @@ function App() {
                <Route path="/About" element={<About/>}/>
                <Route path="/Contact" element={<Contact/>}/>
                <Route path="/Scanning-CV" element={<ScanningCV/>}/>
+               <Route path="/Results-CV" element={<ResultsCV/>}/>
                <Route path="*" element={<NotFoundPage />} />
          </Routes>
      </>

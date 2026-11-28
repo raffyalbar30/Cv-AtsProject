@@ -1,6 +1,12 @@
 import { useState } from "react";
-import { FiSearch, FiLock } from "react-icons/fi";
+import { FiSearch, FiLock, FiLoader } from "react-icons/fi";
 import UploadBox from "./UploadBox";
+import { useNavigate } from "react-router-dom";
+
+
+const API_URL = import.meta.env.VITE_BACK_END_APIKEY;
+
+
 
 
 /**
@@ -11,15 +17,45 @@ export default function ScanCard({ onScan }) {
   const [file, setFile] = useState(null);
   const [role, setRole] = useState("");
   const [error, setError] = useState("");
+  const [loading, setLoading] = useState(false);
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    if (!file) {
-      setError("Pilih file CV dulu sebelum scan.");
-      return;
+  const navigate = useNavigate();
+  const handleSubmit = async (e) => {
+  e.preventDefault();
+
+  if (!file) {
+    setError("Pilih file CV dulu sebelum scan.");
+    return;
+  }
+
+  setError("");
+  setLoading(true);
+
+  try {
+    const formData = new FormData();
+    formData.append("file", file);  
+    formData.append("targetRole", role);
+
+    const res = await fetch(API_URL, {
+      method: "POST",
+      body: formData,
+    });
+
+    const data = await res.json().catch(() => null);
+  
+    if (!res.ok) {
+      throw new Error(data?.message || `Gagal scan CV (status ${res.status})`);
     }
-    setError("");
-    onScan?.({ file, role });
+
+    onScan?.({ file, role, result: data });
+    navigate("/Results-CV", {
+        state: { result: data, role },
+      });
+  } catch (err) {
+    setError(err.message || "Terjadi kesalahan, coba lagi.");
+  } finally {
+    setLoading(false);
+  }
   };
 
   return (
@@ -49,13 +85,22 @@ export default function ScanCard({ onScan }) {
           className="h-12 rounded-xl border border-[#D5D9E6] bg-white px-4 text-[15px] text-[#0F172A] outline-none placeholder:text-[#64748B] focus:border-[#4F46E5] focus:ring-2 focus:ring-[#4F46E5]/20"
         />
       </div>
-
       <button
         type="submit"
-        className="flex h-[54px] items-center justify-center gap-2.5 rounded-[14px] bg-[#4F46E5] text-[16px] font-bold text-white transition-colors hover:bg-[#3730A3]"
+        disabled={loading}
+        className="flex h-[54px] items-center justify-center gap-2.5 rounded-[14px] bg-[#4F46E5] text-[16px] font-bold text-white transition-colors hover:bg-[#3730A3] disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:bg-[#4F46E5]"
       >
-        <FiSearch size={20} />
-        Scan CV Sekarang
+        {loading ? (
+          <>
+            <FiLoader size={20} className="animate-spin" />
+            Scanning CV...
+          </>
+        ) : (
+          <>
+            <FiSearch size={20} />
+            Scan CV Sekarang
+          </>
+        )}
       </button>
 
       {error && (

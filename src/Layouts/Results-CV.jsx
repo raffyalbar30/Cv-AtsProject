@@ -3,55 +3,18 @@ import ScoreCard from "../Components/ResultScore";
 import ScoreBreakdown from "../Components/Scorebreakdown";
 import AiSummary from "../Components/AiSummary";
 import ResultTabs from "../Components/ResultsTabs";
+import { useLocation, Navigate } from "react-router-dom";
 
 
+export default function ResultPage() {
 
+  const { state } = useLocation();
+  if (!state?.result) {
+    return <Navigate to="/Scanning-CV" replace />;
+  }
 
-const mockResult = {
-  fileName: "[nama-file-cv].pdf",
-  role: "Frontend Developer",
-  score: 78,
-  scoreLabel: "Cukup baik, masih bisa ditingkatkan",
-  breakdown: [
-    { label: "Format & keterbacaan", value: 92 },
-    { label: "Struktur bagian", value: 85 },
-    { label: "Kata kunci", value: 61 },
-    { label: "Isi & pencapaian", value: 70 },
-  ],
-  summary:
-    "CV kamu sudah memakai format yang mudah dibaca ATS dan struktur bagiannya jelas. Kekurangan utamanya ada di kata kunci teknis untuk posisi Frontend Developer dan pencapaian kerja yang belum memakai angka. Tambahkan skill yang relevan dan ukur hasil kerjamu supaya skor naik.",
-  tips: [
-    {
-      level: "Penting",
-      title: "Tambahkan kata kunci teknis",
-      body: "Lowongan Frontend Developer biasanya mencari React, TypeScript, dan REST API. Cantumkan yang memang kamu kuasai di bagian Skill dan pengalaman.",
-    },
-    {
-      level: "Penting",
-      title: "Ukur pencapaianmu dengan angka",
-      body: 'Ganti "membuat website" jadi kalimat yang menunjukkan hasil, misalnya jumlah fitur, pengguna, atau peningkatan kecepatan.',
-    },
-    {
-      level: "Sedang",
-      title: "Ringkas bagian profil",
-      body: "Buat 2–3 kalimat yang langsung menyebut peran, skill utama, dan target karier.",
-    },
-    {
-      level: "Ringan",
-      title: "Samakan format tanggal",
-      body: 'Pakai satu format yang konsisten, misalnya "Jan 2025 – Jun 2025".',
-    },
-  ],
-  keywordsFound: ["JavaScript", "HTML", "CSS", "Git", "Tailwind CSS"],
-  keywordsMissing: ["React", "TypeScript", "REST API", "Responsive Design"],
-  strengths: [
-    "Format satu kolom tanpa tabel, mudah dibaca ATS.",
-    "Judul bagian memakai istilah umum (Pengalaman, Pendidikan, Skill).",
-    "Kontak dan tautan portofolio lengkap di bagian atas.",
-  ],
-};
-
-export default function ResultPage({ result = mockResult }) {
+  const { result } = state;
+   
   const ext = result.fileName.split(".").pop().toUpperCase();
 
   return (
