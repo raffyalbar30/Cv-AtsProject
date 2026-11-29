@@ -3,18 +3,24 @@ import ScoreCard from "../Components/ResultScore";
 import ScoreBreakdown from "../Components/Scorebreakdown";
 import AiSummary from "../Components/AiSummary";
 import ResultTabs from "../Components/ResultsTabs";
-import { useLocation, Navigate } from "react-router-dom";
+import { useLocation, Navigate} from "react-router-dom";
+
+
 
 
 export default function ResultPage() {
 
   const { state } = useLocation();
+
+
+
   if (!state?.result) {
     return <Navigate to="/Scanning-CV" replace />;
   }
 
   const { result } = state;
-   
+
+
   const ext = result.fileName.split(".").pop().toUpperCase();
 
   return (
@@ -38,19 +44,23 @@ export default function ResultPage() {
 
             <div className="flex flex-wrap gap-2.5">
               <a
-                href="/scan"
+                href="/Scanning-CV"
                 className="inline-flex items-center gap-2 rounded-xl border border-[#D5D9E6] bg-white px-[18px] py-3 text-[15px] font-bold text-[#0F172A] transition-colors hover:bg-[#EEF2FF] hover:text-[#3730A3]"
               >
                 <FiRotateCcw size={16} strokeWidth={2.4} />
                 Scan ulang
               </a>
+
+              <a href={result.downloadUrl}>
               <button
                 type="button"
-                className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-[#4F46E5] px-[18px] py-3 text-[15px] font-bold text-white transition-colors hover:bg-[#3730A3]"
+                className="inline-flex cursor-pointer min-h-11 items-center gap-2 rounded-xl bg-[#4F46E5] px-[18px] py-3
+                 text-[15px] font-bold text-white transition-colors hover:bg-[#3730A3]"
               >
                 <FiDownload size={16} strokeWidth={2.4} />
                 Download laporan
               </button>
+              </a>
             </div>
           </div>
 
