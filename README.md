@@ -4,9 +4,9 @@ Banyak CV fresh graduate gugur sebelum sempat dibaca recruiter karena tidak lolo
 
 Pengguna cukup meng-upload CV dan, kalau mau, mengisi posisi yang dilamar. AI kemudian menganalisis format dan keterbacaan, struktur bagian, kata kunci, serta isi dan pencapaian. Hasilnya berupa skor ATS, ringkasan, daftar kelebihan dan kekurangan, saran perbaikan sesuai prioritas, dan laporan yang bisa diunduh.
 
-🛠️ Tech stack: React, Vite, Tailwind CSS, React Router, REST API, AI
-🔗 GitHub-Frontend: https://github.com/raffyalbar30/Cv-AtsProject
-🔗 GitHub-Backend: [https://github.com/raffyalbar30/CV-ATS-BE](https://github.com/raffyalbar30/CV-ATS-BE)
+🛠️ **Tech stack:** React, Vite, Tailwind CSS, React Router, REST API, AI<br>
+🔗 **GitHub Frontend:** [raffyalbar30/Cv-AtsProject](https://github.com/raffyalbar30/Cv-AtsProject)<br>
+🔗 **GitHub Backend:** [raffyalbar30/CV-ATS-BE](https://github.com/raffyalbar30/CV-ATS-BE)<br>
  
 <!-- Tambahkan screenshot / GIF demo, misalnya: ![Halaman hasil scan](docs/result.png) -->
   <div>
@@ -196,14 +196,14 @@ CV berisi data pribadi. File yang di-upload hanya dipakai untuk proses analisis 
 
 <table>
    <tr>
-    <td><img src="docs/images/ss13.png" alt="Screenshot 1" width="100%"/></td>
-    <td><img src="docs/images/ss12.png" alt="Screenshot 2" width="100%"/></td>
-    <td><img src="docs/images/ss11.png" alt="Screenshot 3" width="100%"/></td>
+    <td><img src="docs/images/ss1.png" alt="Screenshot 1" width="100%"/></td>
+    <td><img src="docs/images/ss2.png" alt="Screenshot 2" width="100%"/></td>
+    <td><img src="docs/images/ss3.png" alt="Screenshot 3" width="100%"/></td>
   </tr>
   <tr>
-    <td><img src="docs/images/ss10.png" alt="Screenshot 4" width="100%"/></td>
-    <td><img src="docs/images/ss9.png" alt="Screenshot 5" width="100%"/></td>
-    <td><img src="docs/images/ss8.png" alt="Screenshot 6" width="100%"/></td>
+    <td><img src="docs/images/ss4.png" alt="Screenshot 4" width="100%"/></td>
+    <td><img src="docs/images/ss5.png" alt="Screenshot 5" width="100%"/></td>
+    <td><img src="docs/images/ss6.png" alt="Screenshot 6" width="100%"/></td>
   </tr>
 </table>
  
