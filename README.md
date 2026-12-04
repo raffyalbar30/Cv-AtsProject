@@ -1,14 +1,15 @@
-# CV ATS Scanner
+# CV ATS Scanner Berbasis Artificial Intelegent ( AI )
  
 Banyak CV fresh graduate gugur sebelum sempat dibaca recruiter karena tidak lolos penyaringan Applicant Tracking System (ATS). Aku membangun CV ATS Scanner untuk membantu pencari kerja mengetahui kelemahan CV mereka sebelum melamar.
 
 Pengguna cukup meng-upload CV dan, kalau mau, mengisi posisi yang dilamar. AI kemudian menganalisis format dan keterbacaan, struktur bagian, kata kunci, serta isi dan pencapaian. Hasilnya berupa skor ATS, ringkasan, daftar kelebihan dan kekurangan, saran perbaikan sesuai prioritas, dan laporan yang bisa diunduh.
 
 🛠️ Tech stack: React, Vite, Tailwind CSS, React Router, REST API, AI
-🔗 GitHub: https://github.com/raffyalbar30/Cv-AtsProject
+🔗 GitHub-Frontend: https://github.com/raffyalbar30/Cv-AtsProject
+🔗 GitHub-Backend: [https://github.com/raffyalbar30/CV-ATS-BE](https://github.com/raffyalbar30/CV-ATS-BE)
  
 <!-- Tambahkan screenshot / GIF demo, misalnya: ![Halaman hasil scan](docs/result.png) -->
- 
+ <img src="docs/images/ss9.png" alt="Dana-Cermat preview" width="800" />
 ---
  
 ## ✨ Fitur
@@ -190,6 +191,19 @@ CV berisi data pribadi. File yang di-upload hanya dipakai untuk proses analisis 
 - [ ] Riwayat scan untuk pengguna
 - [ ] Mode bandingkan CV dengan deskripsi lowongan (job description)
 - [ ] Deploy frontend & backend
+
+<table>
+   <tr>
+    <td><img src="docs/images/ss13.png" alt="Screenshot 1" width="100%"/></td>
+    <td><img src="docs/images/ss12.png" alt="Screenshot 2" width="100%"/></td>
+    <td><img src="docs/images/ss11.png" alt="Screenshot 3" width="100%"/></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/ss10.png" alt="Screenshot 4" width="100%"/></td>
+    <td><img src="docs/images/ss9.png" alt="Screenshot 5" width="100%"/></td>
+    <td><img src="docs/images/ss8.png" alt="Screenshot 6" width="100%"/></td>
+  </tr>
+</table>
  
 ## 🤝 Kontribusi
  
@@ -197,10 +211,16 @@ Saran dan kontribusi sangat terbuka. Silakan buka *issue* atau kirim *pull reque
  
 ## 👤 Author
  
-**Raffy Albar** — [@raffyalbar30](https://github.com/raffyalbar30)
- 
-## 📄 Lisensi
- 
-<!-- Pilih lisensi, misalnya MIT, lalu tambahkan file LICENSE -->
-Belum ditentukan.
+**Raffy-samaa**
+- GitHub: [@raffyalbar30](https://github.com/raffyalbar30)
+- Instagram: [@raffy_samaa](https://www.instagram.com/raffy_samaa/)
+- LinkedIn: [mohammadraffyalbar](https://www.linkedin.com/in/mohammadraffyalbar/)
+- Back-end: [dana-cermat-be](https://github.com/raffyalbar30/dana-cermat-be)
+
+---
+
+<div align="center">
+If this project helped you, consider leaving a ⭐
+</div>
+
  
