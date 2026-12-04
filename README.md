@@ -9,7 +9,9 @@ Pengguna cukup meng-upload CV dan, kalau mau, mengisi posisi yang dilamar. AI ke
 🔗 GitHub-Backend: [https://github.com/raffyalbar30/CV-ATS-BE](https://github.com/raffyalbar30/CV-ATS-BE)
  
 <!-- Tambahkan screenshot / GIF demo, misalnya: ![Halaman hasil scan](docs/result.png) -->
- <img src="docs/images/ss6.png"  preview" width="800" />
+  <div>
+     <img src="docs/images/ss6.png" alt="Scanner CV preview" width="800" />
+  </div>
 ---
  
 ## ✨ Fitur
