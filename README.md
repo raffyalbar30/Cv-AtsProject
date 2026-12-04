@@ -217,7 +217,7 @@ Saran dan kontribusi sangat terbuka. Silakan buka *issue* atau kirim *pull reque
 - GitHub: [@raffyalbar30](https://github.com/raffyalbar30)
 - Instagram: [@raffy_samaa](https://www.instagram.com/raffy_samaa/)
 - LinkedIn: [mohammadraffyalbar](https://www.linkedin.com/in/mohammadraffyalbar/)
-- Back-end: [dana-cermat-be](https://github.com/raffyalbar30/dana-cermat-be)
+
 
 ---
 
