@@ -1,14 +1,11 @@
 # CV ATS Scanner
  
-Aplikasi web untuk mengecek apakah CV kamu ramah ATS (*Applicant Tracking System*). Upload CV, isi posisi yang dilamar, lalu AI akan menganalisis CV kamu dan memberikan skor, rincian penilaian, serta saran perbaikan — supaya CV lebih mudah lolos tahap seleksi awal.
- 
-Dibuat untuk membantu **fresh graduate** dan **pencari kerja** memperbaiki CV sebelum melamar.
- 
-> **Catatan:** skor yang dihasilkan adalah estimasi kualitas & kesiapan CV terhadap ATS, bukan jaminan diterima kerja.
- 
-<!-- Ganti dengan link demo kalau sudah di-deploy -->
-🔗 **Demo:** _coming soon_
-🔗 **Repo backend:** _tautkan di sini_
+Banyak CV fresh graduate gugur sebelum sempat dibaca recruiter karena tidak lolos penyaringan Applicant Tracking System (ATS). Aku membangun CV ATS Scanner untuk membantu pencari kerja mengetahui kelemahan CV mereka sebelum melamar.
+
+Pengguna cukup meng-upload CV dan, kalau mau, mengisi posisi yang dilamar. AI kemudian menganalisis format dan keterbacaan, struktur bagian, kata kunci, serta isi dan pencapaian. Hasilnya berupa skor ATS, ringkasan, daftar kelebihan dan kekurangan, saran perbaikan sesuai prioritas, dan laporan yang bisa diunduh.
+
+🛠️ Tech stack: React, Vite, Tailwind CSS, React Router, REST API, AI
+🔗 GitHub: https://github.com/raffyalbar30/Cv-AtsProject
  
 <!-- Tambahkan screenshot / GIF demo, misalnya: ![Halaman hasil scan](docs/result.png) -->
  
