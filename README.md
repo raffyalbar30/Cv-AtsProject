@@ -9,7 +9,7 @@ Pengguna cukup meng-upload CV dan, kalau mau, mengisi posisi yang dilamar. AI ke
 🔗 GitHub-Backend: [https://github.com/raffyalbar30/CV-ATS-BE](https://github.com/raffyalbar30/CV-ATS-BE)
  
 <!-- Tambahkan screenshot / GIF demo, misalnya: ![Halaman hasil scan](docs/result.png) -->
- <img src="docs/images/ss9.png" alt="Dana-Cermat preview" width="800" />
+ <img src="docs/images/ss6.png"  preview" width="800" />
 ---
  
 ## ✨ Fitur
